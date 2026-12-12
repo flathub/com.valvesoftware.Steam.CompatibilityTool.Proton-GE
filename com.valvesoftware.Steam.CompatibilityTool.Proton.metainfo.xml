@@ -8,8 +8,11 @@
   <project_license>BSD-3-Clause and LGPL-2.1 and zlib-acknowledgement and Zlib and OFL-1.1 and MIT and MPL-2.0 and LicenseRef-proprietary=https://github.com/GloriousEggroll/proton-ge-custom/blob/master/dist.LICENSE</project_license>
   <metadata_license>CC0-1.0</metadata_license>
   <releases>
-    <release version="11.17" date="2026-12-06">
+    <release version="11.18" date="2026-12-12">
       <description></description>
+    </release>
+    <release version="11.17" date="2026-12-06">
+      <description/>
     </release>
     <release version="11.16" date="2026-11-30">
       <description/>
