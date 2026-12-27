@@ -10,8 +10,8 @@ modules:
     sources:
       # Proton-GE release archive
       - type: archive
-        url: https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-19/GE-Proton11-19-x86_64.tar.gz
-        sha256: 84f8a906b3bf0597489050ddc709f205ba13668debeb412e26c921675b877f9f
+        url: https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-20/GE-Proton11-20-x86_64.tar.gz
+        sha256: 7a5212a5ef8329daebd726afa45db6281f8e9d7d7b1f9da17db3020f8c22bff1
         dest: GE-Proton
         x-checker-data:
           type: json
